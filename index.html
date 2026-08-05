@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFetch - Find Your Next Favorite Meal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">FlavorFetch</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Browse</a></li>
+            <li><a href="#categories" class="nav-link">Categories</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <h1 class="hero-title">Find your next favorite meal...</h1>
+        <p class="hero-subtitle">Discover thousands of fresh, vibrant recipes tailored to your taste and lifestyle. Cook with joy and clarity.</p>
+    </section>
+
+    <section class="section" id="categories">
+        <div class="section-header">
+            <div>
+                <h2 class="section-title">Browse by Category</h2>
+                <p class="section-subtitle">Find exactly what you're craving today.</p>
+            </div>
+        </div>
+        <div class="category-grid">
+            <div class="category-card" data-category="Breakfast">
+                <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=600&q=80" alt="Breakfast">
+                <div class="category-overlay">
+                    <span class="category-title">Breakfast</span>
+                </div>
+            </div>
+            <div class="category-card" data-category="Beef">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Beef">
+                <div class="category-overlay">
+                    <span class="category-title">Beef</span>
+                </div>
+            </div>
+            <div class="category-card" data-category="Seafood">
+                <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80" alt="Seafood">
+                <div class="category-overlay">
+                    <span class="category-title">Seafood</span>
+                </div>
+            </div>
+            <div class="category-card" data-category="Vegan">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Vegan">
+                <div class="category-overlay">
+                    <span class="category-title">Vegan</span>
+                </div>
+            </div>
+            <div class="category-card" data-category="Dessert">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Dessert">
+                <div class="category-overlay">
+                    <span class="category-title">Dessert</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="trending">
+        <div class="section-header">
+            <div>
+                <h2 class="section-title" id="recipesTitle">Trending Recipes</h2>
+                <p class="section-subtitle" id="recipesSubtitle">What the community is loving right now.</p>
+            </div>
+        </div>
+        <div class="recipe-grid" id="recipeGrid"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">FlavorFetch</div>
+        <div class="footer-copy">© 2026 FlavorFetch. All rights reserved.</div>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

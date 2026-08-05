@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFetch - Recipe Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">FlavorFetch</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Browse</a></li>
+            <li><a href="index.html#categories" class="nav-link">Categories</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+        </ul>
+    </header>
+
+    <main class="recipe-page">
+        <div class="recipe-banner-grid">
+            <div class="recipe-banner">
+                <img id="detailImg" src="" alt="Recipe Image">
+                <div class="banner-overlay">
+                    <div class="banner-tags" id="detailTags"></div>
+                    <h1 class="banner-title" id="detailTitle">Loading Recipe...</h1>
+                    <p class="banner-desc" id="detailDesc"></p>
+                </div>
+            </div>
+
+            <div class="overview-card">
+                <h3 class="overview-header">Recipe Overview</h3>
+                <div class="overview-grid">
+                    <div class="overview-item">
+                        <div class="overview-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="overview-label">Prep Time</div>
+                            <div class="overview-val">15 mins</div>
+                        </div>
+                    </div>
+                    <div class="overview-item">
+                        <div class="overview-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 00-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 010 7.75"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="overview-label">Servings</div>
+                            <div class="overview-val">2-4</div>
+                        </div>
+                    </div>
+                    <div class="overview-item">
+                        <div class="overview-icon">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="overview-label">Calories</div>
+                            <div class="overview-val">320 kcal</div>
+                        </div>
+                    </div>
+                    <div class="overview-item">
+                        <div class="overview-icon">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="overview-label">Rating</div>
+                            <div class="overview-val">4.8 (120)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-ingrid">
+            <div class="left-col">
+                <div class="ingredients-card">
+                    <div class="ingredients-header">
+                        <h3 class="ingredients-title">Ingredients</h3>
+                        <span class="unit-toggle">Metric</span>
+                    </div>
+                    <div id="ingredientsContainer"></div>
+                </div>
+
+                <div class="nutr-card">
+                    <h3 class="nutr-title">Nutrition per serving</h3>
+                    <table class="nutr-table">
+                        <tr>
+                            <td class="nutrition-label">Calories</td>
+                            <td class="nutrition-val">320</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrition-label">Protein</td>
+                            <td class="nutrition-val">12g</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrition-label">Carbohydrates</td>
+                            <td class="nutrition-val">45g</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrition-label">Dietary Fiber</td>
+                            <td class="nutrition-val">6g</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrition-label">Fat</td>
+                            <td class="nutrition-val">14g</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="right-col">
+                <div class="inst-card">
+                    <h2 class="inst-title">Instructions</h2>
+                    <div class="steps" id="instList"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">FlavorFetch</div>
+        <div class="footer-copy">© 2026 FlavorFetch. All rights reserved.</div>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
